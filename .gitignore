@@ -1,0 +1,9 @@
+# Claude Code 로컬 설정
+.claude/settings.local.json
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
